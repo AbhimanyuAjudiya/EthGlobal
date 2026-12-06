@@ -10,7 +10,7 @@ good people want on day one._
 Built for ETHGlobal Mumbai 2026 (Continuity track; see [the disclosure](#continuity-disclosure)). Partner programs:
 **Hedera**, **World** and **ENS** are the three partner prizes applied for; **Arkiv** (+ Swarm) is used and listed as a technology. Video: **uploaded with the ETHGlobal submission**; submissions close **Sat 7 Nov 2026 09:00 IST** (no late submissions) · Live: **https://app.recharge.ajudiya.com** (API `https://api.recharge.ajudiya.com`, testnet rails; since Fri 6 Nov 2026 02:50 IST).
 
-## How it works
+## How it works 
 
 1. **Proof → money.** World IDKit 4 proves one human. The nullifier becomes an HMAC'd quota key, and `DataDrop.claim`
    on Hedera EVM pays the sponsor's USDC for that one human, once (a campaign pays at least $1.20 a claim, the cost of

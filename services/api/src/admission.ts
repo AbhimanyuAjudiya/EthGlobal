@@ -3,7 +3,7 @@ export type Release = (committed?: boolean) => void;
 
 /** How long a commit is subtracted from reads that started before it (far longer than any counter read). */
 const COMMIT_MEMORY_MS = 5 * 60_000;
-
+ 
 /**
  * Synchronous reservations against a counter that lives elsewhere (T-46, T-24, RT-A-02, RT-A-03): the chain's
  * per-hour claims and remaining budget, or today's top-up receipts. A request takes `mark()` BEFORE it reads the
